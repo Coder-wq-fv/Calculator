@@ -29,11 +29,9 @@ button{
     font-weight: bold;
     margin: auto;
     font-size: clamp(1rem, 2vw, 1.5rem);
-    opacity: 0.6;
 }
 button:hover{
-    background: #3A7DE9;
-    opacity: 1;
+    background: #043c96;
 }
 #numInput{
     background: #01070f;
