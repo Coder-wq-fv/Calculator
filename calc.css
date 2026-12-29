@@ -41,7 +41,7 @@ button:hover{
     margin-bottom: 15px;
     border-radius: 7px;
     padding: 10px;
-    font-size: clamp(1rem, 2vw, 2rem);
+    border: 2px solid #b6ccf7;
 }
 #btn-clear{
     padding: 10px;
